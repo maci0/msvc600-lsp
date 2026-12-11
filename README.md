@@ -1,4 +1,9 @@
-# msvc600-lsp
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" alt="msvc600-lsp" width="420">
+  </picture>
+</h1>
 
 An LSP server that provides real-time C/C++ syntax checking using Microsoft Visual C++ 6.0 (MSVC6) running under Wine on Linux/macOS.
 
