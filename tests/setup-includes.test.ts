@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach } from 'bun:test';
 import { execFileSync } from 'child_process';
 import * as fs from 'fs';
 import * as os from 'os';

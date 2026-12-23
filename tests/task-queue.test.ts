@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from 'bun:test';
 import { TaskQueue } from '../src/task-queue';
 
 /** Yields to the event loop so queued promise callbacks run. */

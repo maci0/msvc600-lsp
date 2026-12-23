@@ -20,7 +20,7 @@ Debouncing (300 ms) and abort-on-stale ensure only the latest edit triggers a ch
 
 ## Prerequisites
 
-- **Bun 1.4.0** — runs every script in `package.json`, including `build`, `test`, and `start`. The
+- **Bun 1.5.0** — runs every script in `package.json`, including `build`, `test`, and `start`. The
   version is pinned by `packageManager` in `package.json`, which is what wrote `bun.lock`; `bun run
   doctor` reports a mismatch.
 - **Node.js ≥ 18**

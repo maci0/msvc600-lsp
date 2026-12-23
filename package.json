@@ -8,17 +8,17 @@
     "dist",
     "src"
   ],
-  "packageManager": "bun@1.4.0",
+  "packageManager": "bun@1.5.0",
   "bin": {
     "msvc600-lsp": "dist/server.js"
   },
   "scripts": {
     "build": "tsc",
     "watch": "tsc --watch",
-    "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:unit": "vitest run --exclude 'tests/{compiler,server}.test.ts'",
+    "typecheck": "bun check --no-script && bun check --no-script -p tsconfig.test.json",
+    "test": "bun test --timeout 30000",
+    "test:watch": "bun test --watch --timeout 30000",
+    "test:unit": "bun test --timeout 30000 --path-ignore-patterns 'tests/{compiler,server}.test.ts'",
     "lint": "shellcheck scripts/*.sh",
     "verify:repro": "bash scripts/check-reproducible.sh",
     "check": "bun run lint && bun run typecheck && bun run build && bun run test",
@@ -34,13 +34,12 @@
     "vscode-uri": "^3.0.8"
   },
   "devDependencies": {
+    "@types/bun": "1.5.0",
     "@types/node": "^20.11.0",
-    "@vitest/coverage-v8": "1.6.1",
-    "typescript": "^5.4.0",
-    "vitest": "^1.6.0"
+    "typescript": "^5.4.0"
   },
   "engines": {
     "node": ">=18",
-    "bun": "1.4.0"
+    "bun": "1.5.0"
   }
 }

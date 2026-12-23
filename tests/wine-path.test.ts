@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from 'bun:test';
 import { toWinePath, fromWinePath } from '../src/wine-path';
 
 describe('toWinePath', () => {

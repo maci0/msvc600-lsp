@@ -1,4 +1,5 @@
-import { describe, it, expect } from 'vitest';
+import { TextDecoder } from 'util';
+import { describe, it, expect } from 'bun:test';
 import { validateConfig, mergeValidated, defaultConfig, Msvc6Config } from '../src/config';
 import { fuzzJson, invariant } from './helpers/fuzz';
 

@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from 'bun:test';
 import { Semaphore } from '../src/concurrency';
 
 /** Resolves after `ms`, keeping the event loop alive for pending timers. */

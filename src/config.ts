@@ -1,3 +1,4 @@
+import { TextDecoder } from 'util';
 import * as path from 'path';
 import { WINE_MSVC_BASE } from './wine-path';
 import { sanitizeForLog } from './logging';

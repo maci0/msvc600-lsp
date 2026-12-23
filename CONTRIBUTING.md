@@ -19,8 +19,8 @@ from; the tree is not in git.
 bun run check
 ```
 
-`check` is the whole local gate, in order: `shellcheck scripts/*.sh`, then `tsc --noEmit` over
-`src/` plus `tsc -p tsconfig.test.json` over `src/` and `tests/`, then `tsc` emitting `dist/`, then
+`check` is the whole local gate, in order: `shellcheck scripts/*.sh`, then `bun check` over
+`src/` plus `bun check -p tsconfig.test.json` over `src/` and `tests/`, then `tsc` emitting `dist/`, then
 the full test suite. Run `bun run check` before every push. CI (`.github/workflows/ci.yml`) runs
 that same gate on Linux, preceded by `bun install --frozen-lockfile` so a lockfile that no longer
 resolves fails the build instead of being rewritten, and runs the typecheck, test suite and build
@@ -50,7 +50,7 @@ file needs no MSVC 6.0 install (`tests/setup-includes.test.ts` needs a POSIX she
   pure logic tests in the unit files, outside `describeWithToolchain`, so they stay runnable
   everywhere.
 - `tests/tempfile.test.ts` and `tests/encoding.test.ts` write to a directory the test creates
-  rather than counting entries in `os.tmpdir()`: vitest runs files in parallel workers that share
+  rather than counting entries in `os.tmpdir()`: another test run on the same host shares
   it, so a count over the shared directory is order dependent.
 - `tests/fixtures/` holds the `.c` and `.cpp` inputs the compiler suite checks.
 - `tests/fuzz-diagnostics.test.ts` and `tests/fuzz-config.test.ts` fuzz the two parsers that

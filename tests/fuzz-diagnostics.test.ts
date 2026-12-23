@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from 'bun:test';
 import { DiagnosticSeverity } from 'vscode-languageserver-protocol';
 import { parseDiagnostics, toLspDiagnostics, LSP_UINT_MAX } from '../src/diagnostics';
 import { fuzzInputs, invariant } from './helpers/fuzz';

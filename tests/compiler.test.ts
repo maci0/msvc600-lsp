@@ -1,4 +1,4 @@
-import { describe, it, expect, afterEach } from 'vitest';
+import { describe, it, expect, afterEach } from 'bun:test';
 import { randomUUID } from 'crypto';
 import * as fs from 'fs';
 import * as os from 'os';

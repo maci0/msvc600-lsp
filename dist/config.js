@@ -42,6 +42,7 @@ exports.runtimeConfigUpdate = runtimeConfigUpdate;
 exports.runtimeConfigEquals = runtimeConfigEquals;
 exports.configFromEnv = configFromEnv;
 exports.formatIssues = formatIssues;
+const util_1 = require("util");
 const path = __importStar(require("path"));
 const wine_path_1 = require("./wine-path");
 const logging_1 = require("./logging");
@@ -283,7 +284,7 @@ function runtimeConfigEquals(a, b) {
  */
 function isSupportedEncoding(label) {
     try {
-        new TextDecoder(label);
+        new util_1.TextDecoder(label);
         return true;
     }
     catch {

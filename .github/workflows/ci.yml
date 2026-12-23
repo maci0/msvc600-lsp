@@ -22,10 +22,10 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           # must equal the packageManager pin in package.json
-          bun-version: "1.4.0"
+          bun-version: "1.5.0"
       - run: bun install --frozen-lockfile
       - run: bun run typecheck
-      - run: bunx vitest run
+      - run: bun run test
       - run: bun run build
 
   check:
@@ -35,7 +35,7 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           # must equal the packageManager pin in package.json
-          bun-version: "1.4.0"
+          bun-version: "1.5.0"
       - name: Install locked dependencies
         run: bun install --frozen-lockfile
       - name: Install ShellCheck

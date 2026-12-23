@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from 'bun:test';
 import { ValidationSequencer } from '../src/validation-state';
 
 const URI_A = 'file:///tmp/a.c';

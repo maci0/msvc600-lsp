@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from 'bun:test';
 import * as path from 'path';
 import { parseArgs, readVersion, USAGE_EXIT_CODE } from '../src/cli';
 import { PROJECT_ROOT } from './helpers/toolchain';
